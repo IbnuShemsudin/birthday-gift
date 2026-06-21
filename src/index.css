@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  /* Creating custom animation variables inside the v4 engine */
+  --animate-slide-up: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-fade-in: fadeIn 0.2s ease-out forwards;
+
+  @keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+/* Ensure buttery smooth mobile viewport interactions */
+html, body {
+  background-color: var(--color-slate-50);
+  -webkit-overflow-scrolling: touch;
+}
